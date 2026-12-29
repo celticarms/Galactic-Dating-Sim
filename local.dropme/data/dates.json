@@ -1,0 +1,516 @@
+[
+  {
+    "table": "MENU_ITEMS",
+    "add": {
+      "local.dropme:main": {
+        "menu": "main",
+        "label": "Galactic Dating Sim",
+        "sub": "Classic dates / For apps use Ship > Command > Com Link.",
+        "order": 85,
+        "act": "page:local.dropme:feed"
+      },
+      "local.dropme:pause": {
+        "menu": "pause",
+        "label": "Galactic Dating Sim",
+        "sub": "Classic dates / For apps use Ship > Command > Com Link.",
+        "order": 85,
+        "act": "page:local.dropme:feed"
+      }
+    }
+  },
+  {
+    "table": "MENU_PAGES",
+    "add": {
+      "local.dropme:kit00": {
+        "title": "Kit, 29 / Shuttle pilot",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Cleared for approach"
+          },
+          {
+            "text": "“It is now.” Kit takes your hand. For the next forty minutes the simulator quietly bills the fleet for a stationary vehicle."
+          },
+          {
+            "page": "local.dropme:kit",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 1 / 12"
+      },
+      "local.dropme:kit01": {
+        "title": "Kit, 29 / Shuttle pilot",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Voice match 100%"
+          },
+          {
+            "text": "Kit laughs so hard they hit RECORD. Every pilot in the fleet now hears your voice three seconds before disaster."
+          },
+          {
+            "page": "local.dropme:kit",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 2 / 12"
+      },
+      "local.dropme:kit0": {
+        "title": "Kit, 29 / Shuttle pilot",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "DATE NIGHT"
+          },
+          {
+            "text": "Kit kills the engines. A whole sky of simulated stars flickers on. “I programmed the night we met. Remember what you said?”"
+          },
+          {
+            "page": "local.dropme:kit00",
+            "text": "“Is this seat taken?”"
+          },
+          {
+            "page": "local.dropme:kit01",
+            "text": "“Terrain. Terrain. Pull up.”"
+          }
+        ],
+        "foot": "Choose your next move"
+      },
+      "local.dropme:kit10": {
+        "title": "Kit, 29 / Shuttle pilot",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Joint tenancy"
+          },
+          {
+            "text": "By midnight you have a two-bedroom fort and a kiss goodnight. By morning Logistics has assessed it for rent."
+          },
+          {
+            "page": "local.dropme:kit",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 3 / 12"
+      },
+      "local.dropme:kit11": {
+        "title": "Kit, 29 / Shuttle pilot",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Meets expectations"
+          },
+          {
+            "text": "Kit gives you five stars for getting out there and one for staying."
+          },
+          {
+            "page": "local.dropme:kit",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 4 / 12"
+      },
+      "local.dropme:kit1": {
+        "title": "Kit, 29 / Shuttle pilot",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "DATE NIGHT"
+          },
+          {
+            "text": "You land in a pile of foam. Kit lands beside you. “Well, we still have the room for an hour.”"
+          },
+          {
+            "page": "local.dropme:kit10",
+            "text": "Make a foam fort."
+          },
+          {
+            "page": "local.dropme:kit11",
+            "text": "Ask for a performance review."
+          }
+        ],
+        "foot": "Choose your next move"
+      },
+      "local.dropme:kit": {
+        "title": "Kit, 29 / Shuttle pilot",
+        "icon": "log",
+        "body": [
+          {
+            "picture": "pics/256.png",
+            "alt": "Kit, 29 / Shuttle pilot"
+          },
+          {
+            "heading": "I can parallel park a dropship."
+          },
+          {
+            "text": "“Pick a seat. I booked the simulator for two and told Flight Control we were practising docking.”"
+          },
+          {
+            "page": "local.dropme:kit0",
+            "text": "Take the copilot seat."
+          },
+          {
+            "page": "local.dropme:kit1",
+            "text": "Sit on the eject handle."
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Keep scrolling"
+          }
+        ],
+        "foot": "Private channel"
+      },
+      "local.dropme:ren00": {
+        "title": "Ren, 32 / Medic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Meal prep for two"
+          },
+          {
+            "text": "Ren opens a lunchbox full of increasingly convincing organs. You spend Sunday carving tiny lungs out of pears together."
+          },
+          {
+            "page": "local.dropme:ren",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 5 / 12"
+      },
+      "local.dropme:ren01": {
+        "title": "Ren, 32 / Medic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Slow burn"
+          },
+          {
+            "text": "Six weeks later Ren texts you a photo of two sprouts. “Our kids are ugly. Come over.”"
+          },
+          {
+            "page": "local.dropme:ren",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 6 / 12"
+      },
+      "local.dropme:ren0": {
+        "title": "Ren, 32 / Medic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "DATE NIGHT"
+          },
+          {
+            "text": "Ren cuts the tomato into two hearts. “I practised on a potato. That one looked like a kidney.”"
+          },
+          {
+            "page": "local.dropme:ren00",
+            "text": "“Can I see the kidney?”"
+          },
+          {
+            "page": "local.dropme:ren01",
+            "text": "Save the seeds."
+          }
+        ],
+        "foot": "Choose your next move"
+      },
+      "local.dropme:ren10": {
+        "title": "Ren, 32 / Medic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Code pink"
+          },
+          {
+            "text": "You slow dance in ankle-deep water. Ren swaps shifts next week so you can have a full fifteen minutes."
+          },
+          {
+            "page": "local.dropme:ren",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 7 / 12"
+      },
+      "local.dropme:ren11": {
+        "title": "Ren, 32 / Medic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Stable condition"
+          },
+          {
+            "text": "The tomato pulls through. Ren lists you as its emergency contact and leaves with the blanket."
+          },
+          {
+            "page": "local.dropme:ren",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 8 / 12"
+      },
+      "local.dropme:ren1": {
+        "title": "Ren, 32 / Medic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "DATE NIGHT"
+          },
+          {
+            "text": "The sprinkler goes off. Ren stands dripping under a tiny foil blanket. “Still got eleven minutes.”"
+          },
+          {
+            "page": "local.dropme:ren10",
+            "text": "Ask for a dance."
+          },
+          {
+            "page": "local.dropme:ren11",
+            "text": "Put the tomato in recovery."
+          }
+        ],
+        "foot": "Choose your next move"
+      },
+      "local.dropme:ren": {
+        "title": "Ren, 32 / Medic",
+        "icon": "log",
+        "body": [
+          {
+            "picture": "pics/257.png",
+            "alt": "Ren, 32 / Medic"
+          },
+          {
+            "heading": "Off duty. Please be normal."
+          },
+          {
+            "text": "“I have twelve minutes before shift change and one real tomato. Dinner?”"
+          },
+          {
+            "page": "local.dropme:ren0",
+            "text": "Bring two plates."
+          },
+          {
+            "page": "local.dropme:ren1",
+            "text": "Bring a candle."
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Keep scrolling"
+          }
+        ],
+        "foot": "Private channel"
+      },
+      "local.dropme:door00": {
+        "title": "Door 7 / Automatic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Mutual attraction"
+          },
+          {
+            "text": "“Yes. Mind the magnet.” Your helmet stays attached until morning. For the first time in years, Door 7 calls in stuck."
+          },
+          {
+            "page": "local.dropme:door",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 9 / 12"
+      },
+      "local.dropme:door01": {
+        "title": "Door 7 / Automatic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "It’s complicated"
+          },
+          {
+            "text": "“We share a network.” All 46 doors start typing."
+          },
+          {
+            "page": "local.dropme:door",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 10 / 12"
+      },
+      "local.dropme:door0": {
+        "title": "Door 7 / Automatic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "DATE NIGHT"
+          },
+          {
+            "text": "“Smooth.” The doors part just enough to reveal a table for two. There is one chair. “I prefer to stand.”"
+          },
+          {
+            "page": "local.dropme:door00",
+            "text": "Offer a goodnight kiss."
+          },
+          {
+            "page": "local.dropme:door01",
+            "text": "Ask about the other doors."
+          }
+        ],
+        "foot": "Choose your next move"
+      },
+      "local.dropme:door10": {
+        "title": "Door 7 / Automatic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Held open"
+          },
+          {
+            "text": "“I’d like that.” The sun slips behind the planet. For once, the gentle chime is just for you."
+          },
+          {
+            "page": "local.dropme:door",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 11 / 12"
+      },
+      "local.dropme:door11": {
+        "title": "Door 7 / Automatic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "Ticket closed"
+          },
+          {
+            "text": "Support asks if you tried turning the door off and on again. Door 7 marks the conversation as read."
+          },
+          {
+            "page": "local.dropme:door",
+            "text": "Try that date again"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Browse matches"
+          }
+        ],
+        "foot": "Ending 12 / 12"
+      },
+      "local.dropme:door1": {
+        "title": "Door 7 / Automatic",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "DATE NIGHT"
+          },
+          {
+            "text": "“I know. I moved it.” A trail of little arrows leads to the observation deck. “Too much?”"
+          },
+          {
+            "page": "local.dropme:door10",
+            "text": "“A little. Stay for sunset?”"
+          },
+          {
+            "page": "local.dropme:door11",
+            "text": "Report a navigation issue."
+          }
+        ],
+        "foot": "Choose your next move"
+      },
+      "local.dropme:door": {
+        "title": "Door 7 / Automatic",
+        "icon": "log",
+        "body": [
+          {
+            "picture": "pics/258.png",
+            "alt": "Door 7 / Automatic"
+          },
+          {
+            "heading": "Recently separated from the wall."
+          },
+          {
+            "text": "“You walked past me six times today. Was that flirting or is the waypoint broken again?”"
+          },
+          {
+            "page": "local.dropme:door0",
+            "text": "“I wanted to see you open up.”"
+          },
+          {
+            "page": "local.dropme:door1",
+            "text": "“The waypoint is broken.”"
+          },
+          {
+            "page": "local.dropme:feed",
+            "text": "Keep scrolling"
+          }
+        ],
+        "foot": "Private channel"
+      },
+      "local.dropme:feed": {
+        "title": "Galactic Dating Sim",
+        "icon": "log",
+        "body": [
+          {
+            "heading": "3 nearby matches"
+          },
+          {
+            "text": "The Bulwark dating service has used your location. Your location is still the Bulwark."
+          },
+          {
+            "page": "local.dropme:kit",
+            "text": "Kit, 29 / Shuttle pilot"
+          },
+          {
+            "page": "local.dropme:ren",
+            "text": "Ren, 32 / Medic"
+          },
+          {
+            "page": "local.dropme:door",
+            "text": "Door 7 / Automatic"
+          }
+        ],
+        "foot": "Classic dates  /  No read receipts except Door 7"
+      }
+    }
+  }
+]

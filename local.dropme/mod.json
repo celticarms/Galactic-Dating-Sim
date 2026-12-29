@@ -1,0 +1,19 @@
+{
+  "id": "local.dropme",
+  "name": "Galactic Dating Sim",
+  "version": "0.12.0",
+  "optionalDeps": [
+    "local.gds"
+  ],
+  "script": "main.js",
+  "description": "Allow code for Ship > Command > Com Link. Create your Commander under Me. Squad bonds, romance, rumours and a very attentive Choir envoy. Serve 20 years using GDS or 15-minute days. Classic dates in both menus work without code. Disables achievements.",
+  "api": 2,
+  "requires": {
+    "api": 2,
+    "caps": [
+      "hook:shipTabs",
+      "table:MENU_ITEMS",
+      "table:MENU_PAGES"
+    ]
+  }
+}
