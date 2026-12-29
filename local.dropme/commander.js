@@ -54,13 +54,16 @@ export function account(s,time){
   const old=s.wallet
   const legacy=kind==='gds'&&Number.isFinite(s.commander?.since)?s.commander.since:null
   let since=old?.since??legacy??now
-  if(old && old.kind!==kind)since=now==null?null:now-old.elapsed
+  // GDS may be hidden on the first order after switching calendars.
+  // Anchor the saved service time once a date becomes available.
+  if(old && (old.kind!==kind || old.since==null))since=now==null?null:now-(old.elapsed||0)
   const span=kind==='simulation'?7300:termDays(since)
   const elapsed=Math.min(span,Math.max(old?.elapsed||0,now==null||since==null?0:now-since))
   const periods=Math.max(old?.periods||0,Math.floor((elapsed+1e-9)/period))
   const balance=(old?.balance??pay)+(periods-(old?.periods||0))*pay
-  const age=kind==='simulation'?Math.floor(elapsed/365):years(since,since+elapsed)
-  return {kind,since,elapsed,periods,balance,age,expired:elapsed>=span,
+  const expired=old?.expired===true||elapsed>=span
+  const age=expired?20:kind==='simulation'?Math.floor(elapsed/365):since==null?(old?.age||0):years(since,since+elapsed)
+  return {kind,since,elapsed,periods,balance,age,expired,
     remaining:Math.max(1,Math.ceil((periods+1)*period-elapsed))}
 }
 function termDays(start){

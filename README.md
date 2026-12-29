@@ -15,6 +15,6 @@ Your Commander gets 100 credits every 14 days in a personal wallet. Dates and gi
 
 ## Installation
 
-Download [Galactic-Dating-Sim-0.12.0.zip](https://github.com/celticarms/Galactic-Dating-Sim/releases/download/v0.12.0/Galactic-Dating-Sim-0.12.0.zip) and extract the **local.dropme** folder into your Dropnauts mods folder. Enable Galactic Dating Sim, allow **Run code** for Com Link and reload mods. Install only one copy. Classic dates in the main and pause menus work without script permission.
+Download [Galactic-Dating-Sim-0.12.1.zip](https://github.com/celticarms/Galactic-Dating-Sim/releases/download/v0.12.1/Galactic-Dating-Sim-0.12.1.zip) and extract the **local.dropme** folder into your Dropnauts mods folder. Enable Galactic Dating Sim, allow **Run code** for Com Link and reload mods. Install only one copy. Classic dates in the main and pause menus work without script permission.
 
 Achievements are disabled. The campaign shares one inbox. Tested on Steam build 27749666 in a fresh single-player campaign. Co-op and migration from older saves are untested.
